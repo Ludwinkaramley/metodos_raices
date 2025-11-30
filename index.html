@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Métodos Numéricos para Encontrar Raíces</title>
+  <link rel="stylesheet" href="static/css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Métodos para Encontrar Raíces</h1>
+    <form id="equationForm">
+      <label for="equation">Ingresa la Ecuación:</label>
+      <input type="text" id="equation" name="equation" placeholder="Ejemplo: x^3 - e^(0.8x) = 20" required>
+      <br><br>
+
+      <label for="method">Elige el Método:</label>
+      <select id="method" name="method">
+        <option value="bisection">Bisección</option>
+        <option value="newton">Newton-Raphson</option>
+        <option value="secant">Secante</option>
+      </select>
+      <br><br>
+
+      <label for="x0">Valor Inicial x0:</label>
+      <input type="number" id="x0" name="x0" required>
+      <br><br>
+
+      <label for="x1">Segundo Valor Inicial x1 (si aplica):</label>
+      <input type="number" id="x1" name="x1" required>
+      <br><br>
+
+      <button type="submit">Resolver</button>
+    </form>
+
+    <div id="result">
+      <h2>Resultados:</h2>
+      <p id="solution"></p>
+    </div>
+  </div>
+
+  <script src="static/js/app.js"></script>
+</body>
+</html>
